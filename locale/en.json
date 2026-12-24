@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Account balance",
+    "description": "Keeps your DeepSeek account balance visible at the bottom of the sidebar. Select “Balance” to open the account balance panel, where you can review your main and bonus wallets, open usage details or top-up pages, and refresh manually. The plugin reads your balance when it loads, when you open the panel, and once a minute while the panel stays open. It uses the DeepSeek account already signed in on this device, stores no credentials, makes no model requests, and shows only the CNY/USD wallets returned by the account API—not API-key balances or personal spending estimates. On layouts with a collapsed icon rail, the entry becomes a wallet icon; hover it to see the balance. Turning the plugin off removes both the entry and the panel."
+  }
+}
